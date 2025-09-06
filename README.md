@@ -1,14 +1,14 @@
 <!-- Please update value in the {}  -->
 
-<h1 align="center">The picture gallery</h1>
+<h1 align="center">Product catalogue page</h1>
 
 <div align="center">
   <h3>
-    <a href="https://picture-gallery-gw.netlify.app/">
+    <a href="https://product-catalog-page-gw.netlify.app/">
       Demo
     </a>
     <span> | </span>
-    <a href="https://github.com/WaniGaurav/acumen-asmnt-gw">
+    <a href="https://github.com/WaniGaurav/altron-asmnt-cart-page">
       Github
     </a>
   </h3>
@@ -27,7 +27,6 @@
 ## Overview
 
 <p align = "center">
-  <b>Dark View</b>
   <table>
     <tr>
       <th>Desktop View</th>
@@ -35,27 +34,10 @@
     </tr>
     <tr>
       <td>
-        <img src = "/images/deskop-view-dark.png">
+        <img src = "https://github.com/user-attachments/assets/22b274de-176a-49cc-96d7-82cf6569a547">
       </td>
       <td>
-        <img src = "/images/mobile-view-dark.png">
-      </td>
-    </tr>
-  </table>
-</p>
-<p align = "center">
-  <b>Light View</b>
-  <table>
-    <tr>
-      <th>Desktop View</th>
-      <th>Mobile View</th>
-    </tr>
-    <tr>
-      <td>
-        <img src = "/images/deskop-view-light.png">
-      </td>
-      <td>
-        <img src = "/images/mobile-view-light.png">
+        <img src = "https://github.com/user-attachments/assets/7611ecb4-e45e-4381-8cd7-2630f6cf7771">
       </td>
     </tr>
   </table>
@@ -68,12 +50,12 @@
 
 - HTML
 - CSS
-- JavaScript
+- JavaScript & Jquery
 - Netlify
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/91b768d2-4eb9-4143-891f-209b246d7fb9/deploy-status)](https://app.netlify.com/sites/picture-gallery-gw/deploys)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/8e538da7-c225-4bab-bab7-2247cc435f8e/deploy-status)](https://app.netlify.com/projects/product-catalog-page-gw/deploys)
 
 ## Contact
 
-- Website [The-picture-gallery.com](https://picture-gallery-gw.netlify.app/)
+- Website [Product-catalog-page.com](https://product-catalog-page-gw.netlify.app/)
 - GitHub [@WaniGaurav](https://github.com/WaniGaurav)
