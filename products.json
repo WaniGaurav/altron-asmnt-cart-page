@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 59.99,
+    "image": "./images/wireless-headphone.jpg",
+    "description": "High-quality wireless headphones with noise cancellation."
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 129.99,
+    "image": "./images/smart-watch.jpg",
+    "description": "Stay connected with this stylish smart watch."
+  },
+  {
+    "id": 3,
+    "name": "Bluetooth Speaker",
+    "price": 39.99,
+    "image": "./images/wireless-speaker.jpg",
+    "description": "Portable speaker with powerful sound."
+  },
+  {
+    "id": 4,
+    "name": "Gaming Mouse",
+    "price": 25.99,
+    "image": "./images/gaming-mouse.jpg",
+    "description": "Precision gaming mouse with RGB lighting."
+  }
+]
